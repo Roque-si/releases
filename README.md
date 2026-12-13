@@ -10,3 +10,5 @@ The installers for [Roque](https://roque.run): every coding agent, one workspace
 Get the latest from **[Releases](../../releases/latest)**.
 
 Builds are made by the Release workflow of the source repository and published here; this repository holds no code.
+
+See [HANDOFF.md in Roque-si/app](https://github.com/Roque-si/app/blob/main/HANDOFF.md) for how the four repositories fit together, how to release and deploy, and what is left.
