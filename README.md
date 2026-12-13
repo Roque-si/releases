@@ -1,6 +1,6 @@
 # Roque downloads
 
-The installers for [Roque](https://tryroque.si): every coding agent, one workspace, shared memory.
+The installers for [Roque](https://roque.run): every coding agent, one workspace, shared memory.
 
 | | |
 | --- | --- |
